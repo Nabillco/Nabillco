@@ -2,7 +2,7 @@
 
 # Omar Mahmoud
 
-**Computer Science & Intelligent Systems** · Alexandria University  
+**Faculty of computer and data science** · Alexandria University  
 AI Engineer Intern @ [Infinity X Solutions](https://www.linkedin.com/company/infinity-x-solutions) · Previously AI Engineer @ [M.I.A](https://www.linkedin.com/company/mia-robotics)
 
 I build **computer vision**, **document understanding**, and **multimodal** systems — then measure them.
